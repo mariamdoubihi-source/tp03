@@ -1,3 +1,3 @@
-# tp03
+# BLUE·LOOP
 
 Projet HTML/CSS synchronisé depuis **QuickLab2.0 (M104 · CMC Guelmim — OFPPT)**.
