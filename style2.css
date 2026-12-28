@@ -1,0 +1,12 @@
+[title] {
+    color: blue;
+}
+[type="text"] {
+    border: 3px solid black;
+}
+[class~="important"] {
+    font-weight: bold;
+}
+p{
+  color:blue ;
+}

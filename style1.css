@@ -1,4 +1,12 @@
 h1{
   color: darkblue ;
+  font-size: 40px ;
   
+}
+*{
+  color: grey ;
+  front-family : arial , sans-serif;
+}
+ul{
+  list-style-position: inside ;
 }
